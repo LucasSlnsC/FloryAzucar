@@ -1,0 +1,104 @@
+.card {
+    display: grid;
+    grid-template-columns: 110px 1fr auto;
+    gap: 22px;
+    align-items: center;
+    background: white;
+    border: 1px solid #ead9de;
+    border-radius: 28px;
+    padding: 22px;
+    box-shadow: 0 8px 20px rgba(62, 41, 47, 0.04);
+  }
+  
+  .emojiArea {
+    width: 110px;
+    height: 110px;
+    border-radius: 24px;
+    background: linear-gradient(135deg, #fdeff5, #fdf5ec);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 3.2rem;
+  }
+  
+  .info {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+  
+  .title {
+    font-size: 1.6rem;
+    font-weight: 800;
+    color: #231c1c;
+  }
+  
+  .description {
+    font-size: 1rem;
+    line-height: 1.7;
+    color: #625858;
+  }
+  
+  .price {
+    font-size: 1.2rem;
+    font-weight: 700;
+    color: #7a1f47;
+  }
+  
+  .actions {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    gap: 16px;
+  }
+  
+  .qtyBox {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    background: #fbf6f8;
+    border: 1px solid #ebd8df;
+    border-radius: 16px;
+    padding: 8px 12px;
+  }
+  
+  .qtyButton {
+    width: 36px;
+    height: 36px;
+    border: none;
+    border-radius: 12px;
+    background: #ec4899;
+    color: white;
+    font-size: 1.2rem;
+    font-weight: 700;
+    cursor: pointer;
+  }
+  
+  .qty {
+    min-width: 24px;
+    text-align: center;
+    font-weight: 700;
+  }
+  
+  .remove {
+    border: none;
+    background: transparent;
+    color: #c23b6d;
+    font-weight: 700;
+    cursor: pointer;
+  }
+  
+  @media (max-width: 760px) {
+    .card {
+      grid-template-columns: 1fr;
+      text-align: center;
+    }
+  
+    .emojiArea {
+      margin: 0 auto;
+    }
+  
+    .actions {
+      align-items: center;
+    }
+  }

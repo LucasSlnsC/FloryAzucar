@@ -1,0 +1,483 @@
+.main {
+    padding-bottom: 120px;
+  }
+  
+  .container {
+    width: 100%;
+    max-width: 1280px;
+    margin: 0 auto;
+    padding: 0 28px;
+  }
+  
+  .topBar {
+    background: white;
+    border-bottom: 1px solid #e6ded7;
+  }
+  
+  .topBarInner {
+    min-height: 60px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    color: #5e5752;
+    font-size: 0.98rem;
+  }
+  
+  .location {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+  }
+  
+  .dot {
+    width: 10px;
+    height: 10px;
+    background: #ec4899;
+    border-radius: 999px;
+  }
+  
+  .open {
+    color: #12955d;
+    font-weight: 700;
+  }
+  
+  .hero {
+    background: #f8e9ef;
+    padding: 90px 0;
+  }
+  
+  .heroGrid {
+    display: grid;
+    grid-template-columns: 1fr 360px;
+    align-items: center;
+    gap: 70px;
+  }
+  
+  .heroText {
+    max-width: 760px;
+  }
+  
+  .heroTitle {
+    font-size: 5rem;
+    line-height: 1.03;
+    font-weight: 800;
+    color: #4e1830;
+  }
+  
+  .heroTitle span {
+    display: block;
+  }
+  
+  .heroParagraph {
+    margin-top: 30px;
+    max-width: 640px;
+    font-size: 1.45rem;
+    line-height: 1.8;
+    color: #8f3b60;
+  }
+  
+  .heroButtons {
+    margin-top: 40px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 18px;
+  }
+  
+  .primaryBtn,
+  .secondaryBtn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 180px;
+    padding: 16px 24px;
+    border-radius: 18px;
+    font-weight: 700;
+    font-size: 1rem;
+    transition: 0.2s;
+  }
+  
+  .primaryBtn {
+    background: white;
+    border: 1px solid #d8cbc6;
+  }
+  
+  .primaryBtn:hover {
+    background: #fffafc;
+  }
+  
+  .secondaryBtn {
+    background: rgba(255, 255, 255, 0.65);
+    border: 1px solid #d8cbc6;
+  }
+  
+  .secondaryBtn:hover {
+    background: white;
+  }
+  
+  .heroVisual {
+    display: flex;
+    justify-content: center;
+  }
+  
+  .heroCircle {
+    width: 260px;
+    height: 260px;
+    border-radius: 999px;
+    background: #f3bfd7;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 7rem;
+    box-shadow: 0 10px 24px rgba(94, 39, 61, 0.08);
+  }
+  
+  .catalogSection {
+    padding: 90px 0 40px;
+  }
+  
+  .catalogHeader {
+    display: flex;
+    flex-direction: column;
+    gap: 28px;
+  }
+  
+  .sectionTitle {
+    font-size: 4rem;
+    line-height: 1.05;
+    font-weight: 800;
+    color: #1f1a17;
+  }
+  
+  .categories {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 14px;
+  }
+  
+  .categoryButton,
+  .categoryActive {
+    border-radius: 999px;
+    padding: 14px 22px;
+    font-weight: 700;
+    border: 1px solid #d9cfc8;
+    background: white;
+    color: #5e5752;
+    cursor: pointer;
+  }
+  
+  .categoryActive {
+    border-color: #ef61a6;
+    background: #fff2f8;
+    color: #e44795;
+  }
+  
+  .searchWrap {
+    max-width: 420px;
+  }
+  
+  .searchInput {
+    width: 100%;
+    border: 1px solid #d9cfc8;
+    border-radius: 18px;
+    background: white;
+    padding: 16px 18px;
+    font-size: 1rem;
+    outline: none;
+  }
+  
+  .productsHeader {
+    margin-top: 60px;
+    margin-bottom: 38px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+  }
+  
+  .productsTitle {
+    font-size: 3rem;
+    font-weight: 800;
+  }
+  
+  .viewAll {
+    color: #ec4899;
+    font-weight: 700;
+  }
+  
+  .productsGrid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 34px;
+  }
+  
+  .emptyBox {
+    margin-top: 30px;
+    background: white;
+    border: 1px dashed #ccbfb8;
+    border-radius: 28px;
+    padding: 40px;
+    text-align: center;
+    color: #746966;
+  }
+  
+  .aboutSection {
+    padding: 80px 0 40px;
+  }
+  
+  .aboutBox {
+    background: #f8e9ef;
+    border-radius: 40px;
+    padding: 24px;
+  }
+  
+  .aboutGrid {
+    display: grid;
+    grid-template-columns: 1.1fr 0.9fr;
+    gap: 28px;
+  }
+  
+  .aboutMain {
+    background: #f3e0e8;
+    border-radius: 32px;
+    padding: 46px;
+    min-height: 470px;
+  }
+  
+  .label {
+    text-transform: uppercase;
+    letter-spacing: 0.35em;
+    color: #ef4fa1;
+    font-size: 0.95rem;
+    font-weight: 800;
+  }
+  
+  .aboutTitle,
+  .contactTitle {
+    margin-top: 18px;
+    font-size: 4.4rem;
+    line-height: 1.04;
+    font-weight: 800;
+    color: #1f1a17;
+  }
+  
+  .aboutText,
+  .contactText {
+    margin-top: 30px;
+    font-size: 1.4rem;
+    line-height: 1.9;
+    color: #5a5250;
+    max-width: 760px;
+  }
+  
+  .featuresGrid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 22px;
+  }
+  
+  .featureCardWhite,
+  .featureCardBeige {
+    border-radius: 30px;
+    padding: 28px;
+    min-height: 220px;
+  }
+  
+  .featureCardWhite {
+    background: white;
+  }
+  
+  .featureCardBeige {
+    background: #f6edd8;
+  }
+  
+  .featureIcon {
+    font-size: 2.6rem;
+  }
+  
+  .featureTitlePink,
+  .featureTitleBrown {
+    margin-top: 18px;
+    font-size: 2rem;
+    line-height: 1.15;
+    font-weight: 800;
+  }
+  
+  .featureTitlePink {
+    color: #7a1f47;
+  }
+  
+  .featureTitleBrown {
+    color: #8a5a00;
+  }
+  
+  .featureText {
+    margin-top: 14px;
+    font-size: 1.06rem;
+    line-height: 1.75;
+    color: #625a55;
+  }
+  
+  .contactSection {
+    padding: 40px 0 100px;
+  }
+  
+  .contactBox {
+    background: white;
+    border-radius: 40px;
+    padding: 24px;
+    box-shadow: 0 10px 24px rgba(53, 38, 40, 0.05);
+    border: 1px solid #e8ddd7;
+  }
+  
+  .contactGrid {
+    display: grid;
+    grid-template-columns: 1.05fr 0.95fr;
+    gap: 34px;
+    align-items: stretch;
+  }
+  
+  .contactInfo {
+    border-radius: 28px;
+    padding: 22px;
+  }
+  
+  .contactData {
+    margin-top: 34px;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    font-size: 1.18rem;
+    line-height: 1.7;
+    color: #4f4745;
+  }
+  
+  .whatsappCard {
+    border-radius: 32px;
+    background: #f8e9ef;
+    padding: 38px;
+    min-height: 360px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+  }
+  
+  .whatsappTitle {
+    font-size: 2.6rem;
+    font-weight: 800;
+    color: #7a1f47;
+  }
+  
+  .whatsappText {
+    margin-top: 20px;
+    font-size: 1.18rem;
+    line-height: 1.8;
+    color: #914466;
+  }
+  
+  .whatsappButton {
+    margin-top: 28px;
+    display: inline-flex;
+    width: fit-content;
+    align-items: center;
+    justify-content: center;
+    background: #ec4899;
+    color: white;
+    border-radius: 18px;
+    padding: 15px 22px;
+    font-weight: 700;
+  }
+  
+  @media (max-width: 1200px) {
+    .productsGrid {
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+  
+    .heroTitle {
+      font-size: 4.2rem;
+    }
+  
+    .aboutTitle,
+    .contactTitle {
+      font-size: 3.6rem;
+    }
+  }
+  
+  @media (max-width: 900px) {
+    .container {
+      padding: 0 20px;
+    }
+  
+    .heroGrid,
+    .aboutGrid,
+    .contactGrid {
+      grid-template-columns: 1fr;
+    }
+  
+    .heroVisual {
+      order: -1;
+    }
+  
+    .heroButtons {
+      justify-content: center;
+    }
+  
+    .heroText {
+      text-align: center;
+      margin: 0 auto;
+    }
+  
+    .productsGrid {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+  
+    .sectionTitle,
+    .productsTitle,
+    .aboutTitle,
+    .contactTitle,
+    .heroTitle {
+      font-size: 3rem;
+    }
+  }
+  
+  @media (max-width: 640px) {
+    .topBarInner {
+      flex-direction: column;
+      align-items: flex-start;
+      padding: 10px 0;
+    }
+  
+    .productsGrid,
+    .featuresGrid {
+      grid-template-columns: 1fr;
+    }
+  
+    .hero {
+      padding: 60px 0;
+    }
+  
+    .heroCircle {
+      width: 210px;
+      height: 210px;
+      font-size: 5.5rem;
+    }
+  
+    .heroTitle,
+    .sectionTitle,
+    .productsTitle,
+    .aboutTitle,
+    .contactTitle {
+      font-size: 2.4rem;
+    }
+  
+    .heroParagraph,
+    .aboutText,
+    .contactText {
+      font-size: 1.08rem;
+    }
+  
+    .primaryBtn,
+    .secondaryBtn {
+      width: 100%;
+    }
+  }
